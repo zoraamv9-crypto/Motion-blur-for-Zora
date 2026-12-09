@@ -1,1 +1,10 @@
-
+[
+  {
+    "modid": "simplemotionblur",
+    "name": "Simple Motion Blur",
+    "description": "Framebuffer-based motion blur that works without the OpenGL accumulation buffer (gl4es / Android friendly). Use /motionblur <0-9>.",
+    "version": "1.0",
+    "mcversion": "1.8.9",
+    "authorList": []
+  }
+]
